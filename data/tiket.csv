@@ -1,0 +1,61 @@
+id,tarikh,kategori,tajuk,keutamaan,status,unit,minit_selesai
+T001,2026-11-14,Perkakasan,Papan kekunci rosak,Rendah,Dalam tindakan,Sistem,
+T002,2026-11-13,E-mel,E-mel phishing dilaporkan,Rendah,Baru,Infra,
+T003,2026-11-15,Rangkaian,VPN tak boleh sambung,Rendah,Baru,Infra,
+T004,2026-11-03,Rangkaian,Internet perlahan bilik mesyuarat,Rendah,Selesai,Infra,60
+T005,2026-11-20,E-mel,E-mel phishing dilaporkan,Kritikal,Baru,Sistem,
+T006,2026-11-19,Akaun & kata laluan,Lupa kata laluan,Tinggi,Baru,Data,
+T007,2026-11-20,Akaun & kata laluan,Akaun dikunci,Sederhana,Selesai,Sistem,15
+T008,2026-11-08,E-mel,Peti masuk penuh,Rendah,Selesai,Sistem,120
+T009,2026-11-21,E-mel,E-mel tak terima lampiran,Kritikal,Baru,Data,
+T010,2026-11-16,Perkakasan,Monitor berkelip,Tinggi,Selesai,Infra,90
+T011,2026-11-04,Akaun & kata laluan,Perlu akses folder kongsi,Tinggi,Dalam tindakan,Data,
+T012,2026-11-21,Perkakasan,Pencetak tersangkut kertas,Rendah,Selesai,Data,45
+T013,2026-11-17,Akaun & kata laluan,Akaun dikunci,Rendah,Selesai,Sistem,30
+T014,2026-11-28,E-mel,Peti masuk penuh,Tinggi,Selesai,Siber,240
+T015,2026-11-27,E-mel,Peti masuk penuh,Rendah,Selesai,Sistem,90
+T016,2026-11-23,Perkakasan,Pencetak tersangkut kertas,Rendah,Selesai,Siber,120
+T017,2026-11-24,E-mel,Peti masuk penuh,Tinggi,Selesai,Sistem,-
+T018,2026-11-21,Perisian,Excel tergantung,Kritikal,Selesai,Sistem,30
+T019,2026-11-25,Akaun & kata laluan,Lupa kata laluan,Kritikal,Selesai,Data,30
+T020,2026-11-07,Perisian,Pasang perisian PDF,Kritikal,Baru,Siber,
+T021,2026-11-19,Akaun & kata laluan,Akaun dikunci,Kritikal,Selesai,Siber,240
+T022,2026-11-06,Perisian,Excel tergantung,Sederhana,Dalam tindakan,Infra,
+T023,2026-11-02,Akaun & kata laluan,Akaun dikunci,Sederhana,Dalam tindakan,Siber,
+T024,2026-11-06,Perkakasan,Monitor berkelip,Tinggi,Baru,Siber,
+T025,2026-11-22,Akaun & kata laluan,Perlu akses folder kongsi,Rendah,Selesai,Data,90
+T026,2026-11-14,E-mel,Peti masuk penuh,Rendah,Selesai,Data,60
+T027,2026-11-08,Perisian,Excel tergantung,Sederhana,Baru,Data,
+T028,2026-11-12,Akaun & kata laluan,Perlu akses folder kongsi,Rendah,Baru,Sistem,
+T029,2026-11-19,Rangkaian,Wi-Fi tingkat 3 terputus,Tinggi,Selesai,Sistem,30
+T030,2026-11-21,Rangkaian,VPN tak boleh sambung,Sederhana,Dalam tindakan,Siber,
+T031,2026-11-17,Perkakasan,Pencetak tersangkut kertas,Rendah,Selesai,Data,45
+T032,2026-11-11,Perisian,Excel tergantung,Sederhana,Selesai,Sistem,60
+T033,2026-11-28,Perkakasan,Papan kekunci rosak,Sederhana,Selesai,Sistem,60
+T034,2026-11-06,Akaun & kata laluan,Perlu akses folder kongsi,Rendah,Selesai,Siber,45
+T035,2026-11-13,Rangkaian,Wi-Fi tingkat 3 terputus,Tinggi,Selesai,Infra,90
+T036,2026-11-18,E-mel,Peti masuk penuh,Sederhana,Selesai,Infra,240
+T037,2026-11-27,Akaun & kata laluan,Lupa kata laluan,Sederhana,Selesai,Data,120
+T038,2026-11-02,Perkakasan,Monitor berkelip,Kritikal,Baru,Siber,
+T039,2026-11-16,Akaun & kata laluan,Perlu akses folder kongsi,Tinggi,Selesai,Siber,45
+T040,2026-11-05,Rangkaian,Wi-Fi tingkat 3 terputus,Kritikal,Dalam tindakan,Infra,
+T041,2026-11-17,Perkakasan,Papan kekunci rosak,Rendah,Dalam tindakan,Data,
+T042,2026-11-28,Perkakasan,Papan kekunci rosak,Rendah,Baru,Data,-
+T043,2026-11-15,Akaun & kata laluan,Perlu akses folder kongsi,Tinggi,Selesai,Sistem,30
+T044,2026-11-25,Perisian,Excel tergantung,Sederhana,Selesai,Infra,60
+T045,2026-11-06,Akaun & kata laluan,Perlu akses folder kongsi,Kritikal,Baru,Infra,
+T046,2026-11-23,E-mel,Peti masuk penuh,Sederhana,Selesai,Infra,60
+T047,2026-11-27,Rangkaian,Internet perlahan bilik mesyuarat,Rendah,Baru,Infra,
+T048,2026-11-28,Perisian,Excel tergantung,Rendah,Dalam tindakan,Siber,
+T049,2026-11-09,Akaun & kata laluan,Perlu akses folder kongsi,Tinggi,Selesai,Siber,90
+T050,2026-11-06,E-mel,E-mel tak terima lampiran,Tinggi,Selesai,Data,240
+T051,2026-11-28,E-mel,E-mel phishing dilaporkan,Sederhana,Selesai,Infra,60
+T052,2026-11-29,E-mel,Peti masuk penuh,Sederhana,Selesai,Sistem,15
+T053,2026-11-06,Akaun & kata laluan,Akaun dikunci,Rendah,Dalam tindakan,Sistem,
+T054,2026-11-19,Perkakasan,Monitor berkelip,Rendah,Selesai,Sistem,90
+T055,2026-11-10,Akaun & kata laluan,Lupa kata laluan,Rendah,Dalam tindakan,Data,
+T056,2026-11-26,E-mel,E-mel tak terima lampiran,Kritikal,Baru,Siber,
+T057,2026-11-18,E-mel,E-mel tak terima lampiran,Tinggi,Selesai,Data,90
+T058,2026-11-17,E-mel,E-mel phishing dilaporkan,Sederhana,Selesai,Siber,240
+T059,2026-11-28,E-mel,Peti masuk penuh,Sederhana,Dalam tindakan,Data,
+T060,2026-11-12,Rangkaian,Wi-Fi tingkat 3 terputus,Sederhana,Selesai,Data,60
